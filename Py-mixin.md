@@ -1,14 +1,15 @@
 ```py
-
 class Mixin:
     def method(self):
+        print("mixin begin")
         context = super().method()
-        print("hello from mixin")
+        print("hello from Mixin")
         context["mixin"] = 1
         return context
 
 class Base:
     def method(self):
+        print("base begin")
         context = {}
         print("hello from Base")
         context["base"] = 1
@@ -16,6 +17,7 @@ class Base:
 
 class Main(Mixin, Base):
     def method(self):
+        print("main begin")
         context = super().method()
         print("hello from Main")
         context["main"] = 1
@@ -24,14 +26,17 @@ class Main(Mixin, Base):
 
 a = Main()
 a.method()
-
 ```
 
 ```
+>>> 
 >>> a = Main()
 >>> a.method()
+main begin
+mixin begin
+base begin
 hello from Base
-hello from mixin
+hello from Mixin
 hello from Main
 {'base': 1, 'mixin': 1, 'main': 1}
 >>> 
