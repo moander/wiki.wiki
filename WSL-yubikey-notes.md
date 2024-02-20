@@ -6,6 +6,19 @@ Don't follow the old guides that recommend `BlackReloaded/wsl2-ssh-pageant`.
 Use this one instead:
 https://learn.microsoft.com/en-us/windows/wsl/connect-usb
 
+Powershell:
+
+```ps
+usbipd list
+```
+
+```ps
+usbipd bind --busid 1-10
+usbipd attach --wsl --busid 1-10
+```
+
+
+
 ```sh
 gpg --card-status
 ```
