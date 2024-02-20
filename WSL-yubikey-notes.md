@@ -1,4 +1,6 @@
 
+https://learn.microsoft.com/en-us/windows/wsl/connect-usb
+
 ## Linux
 
 ```sh
