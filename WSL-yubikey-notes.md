@@ -1,7 +1,10 @@
 
-https://learn.microsoft.com/en-us/windows/wsl/connect-usb
-
 ## Linux
+
+Don't follow the old guides that recommend `BlackReloaded/wsl2-ssh-pageant`.
+
+Use this one instead:
+https://learn.microsoft.com/en-us/windows/wsl/connect-usb
 
 ```sh
 gpg --card-status
@@ -11,6 +14,8 @@ gpg --card-status
 gpg-connect-agent killagent /bye
 gpg-connect-agent /bye
 ```
+
+![image](https://github.com/moander/wiki/assets/380191/d3caf272-908e-442b-90e5-af24f1de7459)
 
 
 ## Windows
