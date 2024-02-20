@@ -42,5 +42,7 @@ git config --global core.sshcommand "plink -agent"
 git config --global gpg.program "c:\Program Files (x86)\GnuPG\bin\gpg.exe"
 git config --global user.email "moander@outlook.com"
 git config --global user.name moander
+git config --global commit.gpgsign true
+git config --global user.signingkey F45A1CCF8793280E
 ```
 
