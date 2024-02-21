@@ -28,6 +28,10 @@ gpg-connect-agent killagent /bye
 gpg-connect-agent /bye
 ```
 
+```sh
+gpg --list-secret-keys --keyid-format LONG
+```
+
 ![image](https://github.com/moander/wiki/assets/380191/d3caf272-908e-442b-90e5-af24f1de7459)
 
 https://github.com/drduh/YubiKey-Guide?tab=readme-ov-file#replace-agents
