@@ -73,11 +73,6 @@ cd -
 
 ```sh
 tee -a ~/.bashrc << EOT
-EOT
-```
-
-```sh
-tee -a ~/.bashrc << EOT
 # BEGIN MY WSL
 alias rm="rm -i"
 alias mv="mv -i"
