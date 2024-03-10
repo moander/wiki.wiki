@@ -101,6 +101,8 @@ nodenv install 20.11.1
 nodenv global 20.11.1
 ```
 
+Create a new terminal and verify nodenv installation by running:
+
 ```sh
 npm i -g pnpm
 ```
