@@ -1,18 +1,117 @@
-### /etc/wsl.conf
+# /etc/wsl.conf
 
 ```ini
-[boot]
-systemd=true
-
-[interop]
-appendWindowsPath = false
+[network]
+generateResolvConf = false
 ```
 
-Enable `code` command after disabling `appendWindowsPath`
+## /etc/resolv.conf
 
 ```sh
-sudo ln -s '/mnt/c/Users/REPLACE_ME/AppData/Local/Programs/Microsoft VS Code/bin/code' /usr/local/bin/code
+echo nameserver 1.1.1.1 | sudo tee /etc/resolv.conf
 ```
 
-### Docker Desktop
-![image](https://github.com/moander/wiki/assets/380191/86378d01-332c-4a6b-bd1c-4841f32bf0d7)
+## apt-get install
+
+```sh
+sudo apt update
+
+sudo apt install -y dotnet-sdk-7.0 dotnet-sdk-8.0
+
+sudo apt install -y nmap gh make redis gcc
+```
+
+## git config
+
+```sh
+gh auth login
+```
+
+```sh
+tee -a ~/.bashrc << EOT
+Thumbs.db
+.DS_Store
+*.swp
+**/*:Zone.Identifier
+**/*:SmartScreen
+EOT
+```
+
+```sh
+git config --global user.email moander@outlook.com
+git config --global user.name moander
+
+git config --global pull.rebase true
+git config --global alias.co checkout
+git config --global alias.b branch
+git config --global alias.s status
+git config --global alias.c commit
+git config --global alias.rb rebase
+git config --global alias.cp cherry-pick
+
+git config --global user.signingkey /home/moander/.ssh/gitsign_ed25519.pub
+git config --global core.excludesfile ~/global.gitignore
+git config --global core.editor code --wait
+git config --global init.defaultbranch main
+git config --global gpg.format ssh
+git config --global commit.gpgsign true
+```
+
+# nodenv
+
+```sh
+git clone https://github.com/nodenv/nodenv.git ~/.nodenv
+mkdir -p ~/.nodenv/plugins
+git clone https://github.com/nodenv/node-build.git ~/.nodenv/plugins/node-build
+cd ~/.nodenv
+./configure
+make -C src
+cd -
+```
+
+# .bashrc
+
+```sh
+tee -a ~/.bashrc << EOT
+EOT
+```
+
+```sh
+tee -a ~/.bashrc << EOT
+# BEGIN MY WSL
+alias rm="rm -i"
+alias mv="mv -i"
+alias cp="cp -i"
+alias pn=pnpm
+alias nskube='kubectl config set-context --current --namespace'
+
+export BUILDKIT_PROGRESS=plain
+export INITIAL_ADMIN_EMAIL=mortenwrk@gmail.com
+
+# nodenv
+export PATH="\$HOME/.nodenv/bin:\$PATH"
+eval "\$(nodenv init - bash)"
+
+# END MY WSL
+EOT
+```
+
+```sh
+nodenv install 20.11.1
+nodenv global 20.11.1
+```
+
+```sh
+npm i -g pnpm
+```
+
+# sudo Windows Hello
+
+```sh
+mkdir ~/wsl-hello
+cd ~/wsl-hello
+wget http://github.com/nullpo-head/WSL-Hello-sudo/releases/latest/download/release.tar.gz
+tar xvf release.tar.gz
+cd release
+./install.sh
+```
