@@ -51,7 +51,7 @@ git config --global alias.cp cherry-pick
 
 git config --global user.signingkey /home/moander/.ssh/gitsign_ed25519.pub
 git config --global core.excludesfile ~/global.gitignore
-git config --global core.editor code --wait
+git config --global core.editor "code -n --wait"
 git config --global init.defaultbranch main
 git config --global gpg.format ssh
 git config --global commit.gpgsign true
