@@ -66,8 +66,8 @@ EOT
 ```
 
 ```sh
-git config --global user.email $USER@outlook.com
-git config --global user.name $USER
+git config --global user.email $USER@outlook.com  # replace me
+git config --global user.name $USER               # replace me
 
 git config --global pull.rebase true
 git config --global alias.co checkout
