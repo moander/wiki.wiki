@@ -1,4 +1,14 @@
-# /etc/wsl.conf
+# Install WSL
+
+In `cmd.exe` run:
+
+```bat
+wsl.exe --install
+```
+
+# Setup WSL
+
+## /etc/wsl.conf
 
 ```sh
 sudo tee /etc/wsl.conf << EOT
