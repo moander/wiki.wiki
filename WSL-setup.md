@@ -38,8 +38,8 @@ EOT
 ```
 
 ```sh
-git config --global user.email moander@outlook.com
-git config --global user.name moander
+git config --global user.email replace_me@outlook.com
+git config --global user.name replace_me
 
 git config --global pull.rebase true
 git config --global alias.co checkout
@@ -49,7 +49,7 @@ git config --global alias.c commit
 git config --global alias.rb rebase
 git config --global alias.cp cherry-pick
 
-git config --global user.signingkey /home/moander/.ssh/gitsign_ed25519.pub
+git config --global user.signingkey /home/replace_me/.ssh/gitsign_ed25519.pub
 git config --global core.excludesfile ~/global.gitignore
 git config --global core.editor "code --wait"
 git config --global init.defaultbranch main
