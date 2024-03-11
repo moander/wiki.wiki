@@ -33,7 +33,7 @@ gh auth login
 ```
 
 ```sh
-tee -a ~/global.gitignore << EOT
+tee ~/global.gitignore << EOT
 Thumbs.db
 .DS_Store
 *.swp
