@@ -8,6 +8,33 @@ wsl.exe --install
 
 # Setup WSL
 
+
+## sudo Windows Hello
+
+```sh
+mkdir ~/wsl-hello
+cd ~/wsl-hello
+wget http://github.com/nullpo-head/WSL-Hello-sudo/releases/latest/download/release.tar.gz
+tar xvf release.tar.gz
+cd release
+./install.sh
+```
+
+Verify in a new terminal by running:
+
+```sh
+sudo echo hello
+```
+
+#### Remove user's password
+
+NOTE! Do not run this command before you have verified that `sudo echo hello` works in a new terminal.
+
+```sh
+sudo passwd -d $USER
+```
+
+
 ## Copy files from your old environment
 
 * `~/.ssh` contains your git signing key
@@ -165,29 +192,4 @@ Create a new terminal and verify nodenv installation by running:
 
 ```sh
 npm i -g pnpm
-```
-
-# sudo Windows Hello
-
-```sh
-mkdir ~/wsl-hello
-cd ~/wsl-hello
-wget http://github.com/nullpo-head/WSL-Hello-sudo/releases/latest/download/release.tar.gz
-tar xvf release.tar.gz
-cd release
-./install.sh
-```
-
-Verify in a new terminal by running:
-
-```sh
-sudo echo hello
-```
-
-## Remove user's password
-
-NOTE! Do not run this command before you have verified that `sudo echo hello` works in a new terminal.
-
-```sh
-sudo passwd -d $USER
 ```
