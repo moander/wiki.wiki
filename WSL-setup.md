@@ -93,6 +93,23 @@ If you don't have an existing key in your `.ssh` folder, run:
 ssh-keygen -t ed25519 -q -N "" -f ~/.ssh/gitsign_ed25519
 ```
 
+#### Add signing key to your Github account
+
+NOTE! You must choose signing key when adding a new key.
+
+* Do not use the same key for signing and authentication!
+
+Output key you need to add in your Github account:
+
+```sh
+cat ~/.ssh/gitsign_ed25519.pub
+```
+
+Go to https://github.com/settings/ssh/new
+
+<img width="312" alt="image" src="https://github.com/moander/wiki/assets/380191/51f54784-50a9-49e9-b9cb-9e5349236ea0">
+
+
 # nodenv
 
 ```sh
