@@ -1,6 +1,9 @@
 # /etc/wsl.conf
 
 ```ini
+[boot]
+systemd=true
+
 [network]
 generateResolvConf = false
 ```
