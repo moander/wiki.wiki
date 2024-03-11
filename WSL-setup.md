@@ -125,3 +125,17 @@ tar xvf release.tar.gz
 cd release
 ./install.sh
 ```
+
+Verify in a new terminal by running:
+
+```sh
+sudo echo hello
+```
+
+## Remove user's password
+
+NOTE! Do not run this command before you have verified that `sudo echo hello` works in a new terminal.
+
+```sh
+sudo passwd -d $USER
+```
