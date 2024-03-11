@@ -28,12 +28,20 @@ gh auth login
 ```
 
 ```sh
-tee -a ~/.bashrc << EOT
+tee -a ~/global.gitignore << EOT
 Thumbs.db
 .DS_Store
 *.swp
 **/*:Zone.Identifier
 **/*:SmartScreen
+
+Thumbs.db
+.DS_Store
+*.swp
+**/*:Zone.Identifier
+**/*:SmartScreen
+
+quasar.config.js.temporary.*
 EOT
 ```
 
