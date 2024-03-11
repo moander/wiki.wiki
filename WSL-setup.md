@@ -8,6 +8,11 @@ wsl.exe --install
 
 # Setup WSL
 
+## Copy files from your old environment
+
+* `~/.ssh` contains your git signing key
+* `~/.microsoft` contains dotnet user-secrets
+
 ## /etc/wsl.conf
 
 ```sh
@@ -78,6 +83,14 @@ git config --global core.editor "code --wait"
 git config --global init.defaultbranch main
 git config --global gpg.format ssh
 git config --global commit.gpgsign true
+```
+
+### Git signing key
+
+If you don't have an existing key in your `.ssh` folder, run:
+
+```sh
+ssh-keygen -t ed25519 -q -N "" -f ~/.ssh/gitsign_ed25519
 ```
 
 # nodenv
