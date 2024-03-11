@@ -1,11 +1,13 @@
 # /etc/wsl.conf
 
-```ini
+```sh
+sudo tee /etc/wsl.conf << EOT
 [boot]
 systemd=true
 
 [network]
 generateResolvConf = false
+EOT
 ```
 
 ## /etc/resolv.conf
