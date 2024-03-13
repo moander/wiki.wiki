@@ -8,6 +8,12 @@ wsl.exe --install
 
 # Setup WSL
 
+## Docker
+
+Open [Docker Desktop](https://docker.com) and enable WSL integration for your newly installed Ubuntu.
+
+<img width="554" alt="image" src="https://github.com/moander/wiki/assets/380191/810cc961-f160-4815-9ff5-ec07bbf12fc5">
+
 
 ## sudo Windows Hello
 
