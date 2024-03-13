@@ -135,7 +135,7 @@ git config --global commit.gpgsign true
 If you don't have an existing key in your `.ssh` folder, run:
 
 ```sh
-ssh-keygen -t ed25519 -q -N "" -f ~/.ssh/gitsign_ed25519
+test -f ~/.ssh/gitsign_ed25519 || ssh-keygen -t ed25519 -q -N "" -f ~/.ssh/gitsign_ed25519
 ```
 
 #### Add signing key to your Github account
