@@ -4,7 +4,7 @@
 ## Install SQL server
 
 ```sh
-docker run -p 1435:1433 -d --name sql1 -e ACCEPT_EULA=Y -e 'MSSQL_SA_PASSWORD=Bla_Bla_123' mcr.microsoft.com/mssql/server:2022-latest
+docker run -p 1434:1433 -d --name sql1 -e ACCEPT_EULA=Y -e 'MSSQL_SA_PASSWORD=Bla_Bla_123' mcr.microsoft.com/mssql/server:2022-latest
 ```
 
 ## Stop SQL server
