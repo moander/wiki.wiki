@@ -15,8 +15,6 @@ You can also do this from [Docker Desktop](https://docker.com)
 docker stop sql1
 ```
 
-<img width="426" alt="image" src="https://github.com/moander/wiki/assets/380191/2f4bd7a1-1bec-4940-a05e-c552e4e9386a">
-
 ## Delete server
 
 ```sh
@@ -47,4 +45,10 @@ server=localhost,1434; user id=sa; password=Bla_Bla_123; encrypt=true; trustServ
 ### Browse tables
 
 <img width="371" alt="image" src="https://github.com/moander/wiki/assets/380191/11310bf4-94dc-49ff-8238-30543b894e0c">
+
+## Docker Desktop
+
+You can start / stop the SQL server from [Docker Desktop](https://docker.com) as well:
+
+<img width="426" alt="image" src="https://github.com/moander/wiki/assets/380191/2f4bd7a1-1bec-4940-a05e-c552e4e9386a">
 
