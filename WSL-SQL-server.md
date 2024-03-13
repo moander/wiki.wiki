@@ -7,20 +7,6 @@
 docker run -p 1434:1433 -d --name sql1 -e ACCEPT_EULA=Y -e 'MSSQL_SA_PASSWORD=Bla_Bla_123' mcr.microsoft.com/mssql/server:2022-latest
 ```
 
-## Stop SQL server
-
-You can also do this from [Docker Desktop](https://docker.com)
-
-```sh
-docker stop sql1
-```
-
-## Delete server
-
-```sh
-docker rm sql1
-```
-
 ## Connect from VS Code
 
 ### Install extension `ms-mssql.mssql`:
@@ -45,6 +31,18 @@ server=localhost,1434; user id=sa; password=Bla_Bla_123; encrypt=true; trustServ
 ### Browse tables
 
 <img width="371" alt="image" src="https://github.com/moander/wiki/assets/380191/11310bf4-94dc-49ff-8238-30543b894e0c">
+
+## Stop SQL server
+
+```sh
+docker stop sql1
+```
+
+## Delete server
+
+```sh
+docker rm sql1
+```
 
 ## Docker Desktop
 
