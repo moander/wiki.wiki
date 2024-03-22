@@ -3,7 +3,7 @@
 In `cmd.exe` run:
 
 ```bat
-wsl.exe --install
+wsl.exe --install Ubuntu-22.04
 ```
 
 # Setup WSL
