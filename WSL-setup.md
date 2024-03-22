@@ -37,7 +37,7 @@ sudo echo hello
 NOTE! Do not run this command before you have verified that `sudo echo hello` works in a new terminal.
 
 ```sh
-sudo passwd -d $USER
+
 ```
 
 
