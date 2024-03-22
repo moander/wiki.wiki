@@ -169,7 +169,7 @@ alias pn=pnpm
 alias nskube='kubectl config set-context --current --namespace'
 
 export BUILDKIT_PROGRESS=plain
-export INITIAL_ADMIN_EMAIL=mortenwrk@gmail.com
+export INITIAL_ADMIN_EMAIL=
 
 # nodenv
 export PATH="\$HOME/.nodenv/bin:\$PATH"
