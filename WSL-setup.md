@@ -180,6 +180,10 @@ EOT
 ```
 
 ```sh
+source ~/.bashrc
+```
+
+```sh
 nodenv install 20.11.1
 nodenv global 20.11.1
 ```
