@@ -86,6 +86,8 @@ gcloud auth login
 
 ## git config
 
+Choose "http" as auth method when logging in to github:
+
 ```sh
 gh auth login
 ```
