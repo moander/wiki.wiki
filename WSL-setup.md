@@ -68,7 +68,7 @@ echo nameserver 1.1.1.1 | sudo tee /etc/resolv.conf
 ```sh
 sudo apt update
 
-sudo apt install -y nmap gh make redis gcc apt-transport-https ca-certificates gnupg wget curl
+sudo apt install -y nmap gh make redis gcc apt-transport-https ca-certificates gnupg wget curl jq
 ```
 
 ## Install gcloud cli
@@ -99,13 +99,6 @@ Thumbs.db
 *.swp
 **/*:Zone.Identifier
 **/*:SmartScreen
-
-Thumbs.db
-.DS_Store
-*.swp
-**/*:Zone.Identifier
-**/*:SmartScreen
-
 quasar.config.js.temporary.*
 EOT
 ```
